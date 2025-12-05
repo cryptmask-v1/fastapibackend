@@ -1,0 +1,92 @@
+[
+    {
+        "id": 1,
+        "title": "Complete quarterly project proposal",
+        "description": "Finalize and submit the Q1 project proposal to management team",
+        "completed": false,
+        "priority": "high",
+        "due_date": "2025-12-10",
+        "created_at": "2025-12-04T09:30:00"
+    },
+    {
+        "id": 2,
+        "title": "Review and merge pull requests",
+        "description": "Check pending code reviews from team members and merge approved PRs",
+        "completed": false,
+        "priority": "high",
+        "due_date": "2025-12-05",
+        "created_at": "2025-12-04T10:15:00"
+    },
+    {
+        "id": 3,
+        "title": "Update project dependencies",
+        "description": "Upgrade npm packages and resolve dependency conflicts in main branch",
+        "completed": true,
+        "priority": "medium",
+        "due_date": "2025-12-03",
+        "created_at": "2025-12-01T14:20:00"
+    },
+    {
+        "id": 4,
+        "title": "Prepare presentation slides",
+        "description": "Create slides for client demo scheduled next week including features and roadmap",
+        "completed": false,
+        "priority": "high",
+        "due_date": "2025-12-08",
+        "created_at": "2025-12-02T11:00:00"
+    },
+    {
+        "id": 5,
+        "title": "Fix critical authentication bug",
+        "description": "Resolve login issue affecting 15% of users on production environment",
+        "completed": false,
+        "priority": "high",
+        "due_date": "2025-12-04",
+        "created_at": "2025-12-03T08:45:00"
+    },
+    {
+        "id": 6,
+        "title": "Schedule team meeting",
+        "description": "Coordinate weekly standup meeting with development team for sprint planning",
+        "completed": true,
+        "priority": "medium",
+        "due_date": "2025-12-02",
+        "created_at": "2025-11-30T13:30:00"
+    },
+    {
+        "id": 7,
+        "title": "Write API documentation",
+        "description": "Complete OpenAPI/Swagger documentation for REST endpoints and authentication flow",
+        "completed": false,
+        "priority": "medium",
+        "due_date": "2025-12-12",
+        "created_at": "2025-12-01T16:00:00"
+    },
+    {
+        "id": 8,
+        "title": "Set up monitoring alerts",
+        "description": "Configure CloudWatch alarms for CPU, memory, and error rate thresholds",
+        "completed": false,
+        "priority": "medium",
+        "due_date": "2025-12-09",
+        "created_at": "2025-12-04T09:00:00"
+    },
+    {
+        "id": 9,
+        "title": "Conduct code review training",
+        "description": "Lead training session on code review best practices and security standards",
+        "completed": false,
+        "priority": "low",
+        "due_date": "2025-12-15",
+        "created_at": "2025-12-02T10:30:00"
+    },
+    {
+        "id": 10,
+        "title": "Backup database and verify recovery",
+        "description": "Execute full database backup and test recovery procedures in staging environment",
+        "completed": false,
+        "priority": "high",
+        "due_date": "2025-12-06",
+        "created_at": "2025-12-04T08:00:00"
+    }
+]
